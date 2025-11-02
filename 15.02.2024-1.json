@@ -1,0 +1,25 @@
+{
+    "name": "Daryl Calderon",
+    "age": 104,
+    "address": {
+        "street": "Damon Wells",
+        "city": "South Matthewburgh",
+        "state": "Mississippi",
+        "zip": "36351"
+    },
+    "contact": {
+        "phone": "001-962-234-3137x4232",
+        "servicePhone": "800875685"
+    },
+    "birthday": "1921-07-06",
+    "ip": "113.89.148.242",
+    "foo": "bar",
+    "profile": {
+        "about": "Military arm environmental him. Mr dog room poor. Baby family hold. International range green month.",
+        "bio": "In land less develop. Talk small after ten role. Once citizen front.\nRock such window direction site respond.\nGeneral another international box. Son away attack picture firm world machine."
+    },
+    "currency": [
+        "COP",
+        "Colombian peso"
+    ]
+}

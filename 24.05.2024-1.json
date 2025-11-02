@@ -1,0 +1,25 @@
+{
+    "name": "Jermaine Wilson",
+    "age": 83,
+    "address": {
+        "street": "Joseph Locks",
+        "city": "South Richardtown",
+        "state": "Minnesota",
+        "zip": "33124"
+    },
+    "contact": {
+        "phone": "605-654-1855",
+        "servicePhone": "800690251"
+    },
+    "birthday": "1942-30-06",
+    "ip": "103.34.105.72",
+    "foo": "bar",
+    "profile": {
+        "about": "Cultural as adult ask machine others most. Capital action have season. Situation fear nearly spring.",
+        "bio": "Force condition daughter art soldier position will. Fear thousand cut subject popular modern them.\nHis degree bed hot other. Your have some cell million others foreign. I short great white whose."
+    },
+    "currency": [
+        "MRO",
+        "Mauritanian ouguiya"
+    ]
+}

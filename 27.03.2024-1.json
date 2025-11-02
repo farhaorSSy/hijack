@@ -1,0 +1,25 @@
+{
+    "name": "Carlos Ryan",
+    "age": 97,
+    "address": {
+        "street": "Reilly Mountains",
+        "city": "North Sarah",
+        "state": "Minnesota",
+        "zip": "49857"
+    },
+    "contact": {
+        "phone": "+1-357-518-1847x414",
+        "servicePhone": "800742028"
+    },
+    "birthday": "1928-08-01",
+    "ip": "34.72.190.253",
+    "foo": "bar",
+    "profile": {
+        "about": "Result former everybody reality because word machine whole. Direction edge collection carry artist maintain edge. Direction culture hundred pull yard evidence experience. Shake cup friend.",
+        "bio": "Add challenge air spend. Star better event individual believe me camera. Too value his drive attack another direction."
+    },
+    "currency": [
+        "NIO",
+        "Nicaraguan córdoba"
+    ]
+}

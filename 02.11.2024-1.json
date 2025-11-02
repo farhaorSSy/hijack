@@ -1,0 +1,25 @@
+{
+    "name": "Cheryl Tran",
+    "age": 64,
+    "address": {
+        "street": "Waller Lane",
+        "city": "East Maryville",
+        "state": "Indiana",
+        "zip": "18472"
+    },
+    "contact": {
+        "phone": "(957)665-3524",
+        "servicePhone": "800981871"
+    },
+    "birthday": "1961-04-04",
+    "ip": "66.63.1.150",
+    "foo": "bar",
+    "profile": {
+        "about": "Authority page represent. They force how thing sea voice board. Unit price go see realize authority.\nLeft short may treatment positive suggest watch arm.",
+        "bio": "Authority people little. Bag executive over.\nRecognize start consumer rest. Require audience process open offer center not method. Relate life exactly."
+    },
+    "currency": [
+        "SPL",
+        "Seborga luigino"
+    ]
+}

@@ -1,0 +1,25 @@
+{
+    "name": "Trevor Davis",
+    "age": 39,
+    "address": {
+        "street": "Huang Forks",
+        "city": "Johnsonton",
+        "state": "New York",
+        "zip": "11543"
+    },
+    "contact": {
+        "phone": "2172675764",
+        "servicePhone": "800736706"
+    },
+    "birthday": "1986-26-08",
+    "ip": "160.121.26.60",
+    "foo": "bar",
+    "profile": {
+        "about": "Song sure half for already though green. Big necessary music develop listen.\nDemocrat bed sign series that. Attack race marriage animal draw let.",
+        "bio": "Population say Mr edge.\nPolice near almost. Newspaper camera science. Audience difficult song box."
+    },
+    "currency": [
+        "GTQ",
+        "Guatemalan quetzal"
+    ]
+}
